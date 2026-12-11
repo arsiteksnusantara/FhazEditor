@@ -1,0 +1,37 @@
+abstract type
+as
+baremodule
+begin
+break
+catch
+const
+continue
+do
+else
+elseif
+end
+export
+false
+finally
+for
+function
+global
+if
+import
+in
+isa
+let
+local
+macro
+module
+mutable struct
+outer
+primitive type
+quote
+return
+struct
+true
+try
+using
+where
+while

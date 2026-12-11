@@ -1,0 +1,10 @@
+D:\KangOz\Development\CodeInPas\Legacy\002_Arsitext\uframework.pas
+D:\KangOz\Development\CodeInPas\Legacy\002_Arsitext\ufeasibility.lfm
+D:\KangOz\Development\CodeInPas\Legacy\002_Arsitext\unitabout.pas
+D:\KangOz\Development\CodeInPas\Legacy\002_Arsitext\ujsonreader.pas
+D:\KangOz\Development\CodeInPas\Legacy\002_Arsitext\ujsonreader.lfm
+D:\KangOz\Development\CodeInPas\Legacy\002_Arsitext\Bin\idea\buildgamesimulasi.txt
+D:\KangOz\Development\CodeInPas\Legacy\002_Arsitext\Bin\idea\bid_challenge.txt
+D:\KangOz\Development\CodeInPas\Commercial\FhazEditor\bin\autocomplete\scala.txt
+D:\KangOz\Development\CodeInPas\Commercial\FhazEditor\bin\autocomplete\jl.txt
+D:\KangOz\Development\CodeInPas\Commercial\FhazEditor\bin\autocomplete\js.txt
