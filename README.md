@@ -38,4 +38,8 @@ Core Features:
 - **Target OS**: Windows (x86_64), Linux (GTK2 / Qt5 / Qt6)
 - **External Dependencies**: None (Self-contained binary)
 
+## License
+
+This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.  
+*(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
 
