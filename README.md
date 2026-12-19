@@ -43,3 +43,10 @@ Core Features:
 This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.  
 *(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
 
+--
+## Download Free Release
+
+[<img width="68" height="60" alt="image" src="https://github.com/user-attachments/assets/c725aa0e-34b7-4e36-a357-29c76ebbabca" />](https://apps.microsoft.com/detail/9P82L733WDJS?hl=en-us&gl=ID&ocid=pdpshare) 
+
+
+
