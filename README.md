@@ -35,7 +35,7 @@ Core Features:
 
 - **Language / Environment**: Object Pascal / [Free Pascal Compiler (FPC)](https://www.freepascal.org/) (>= 3.2.x)
 - **IDE**: [Lazarus](https://www.lazarus-ide.org/) (>= 3.x / LCL)
-- **Target OS**: Windows (x86_64), Linux (GTK2 / Qt5 / Qt6)
+- **Target OS**: Windows (x86_64)
 - **External Dependencies**: None (Self-contained binary)
 
 ## License
@@ -45,9 +45,10 @@ This project is licensed under the GNU General Public License v3.0 — see the [
 
 
 
-## Get Full Binary
+## Installation
+Don't want to build from source? Get it directly from the Microsoft Store:
 
-[<img width="68" height="60" alt="image" src="https://github.com/user-attachments/assets/c725aa0e-34b7-4e36-a357-29c76ebbabca" />](https://apps.microsoft.com/detail/9P82L733WDJS?hl=en-us&gl=ID&ocid=pdpshare) 
+[![Download from Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Download-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9P82L733WDJS?hl=en-us&gl=ID&ocid=pdpshare) 
 
 
 
